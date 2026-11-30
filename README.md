@@ -10,6 +10,9 @@
 
 An end-to-end, AI/ML-driven supply chain and material demand forecasting system developed for **Smart India Hackathon (SIH)** to optimize inventory, procurement schedules, and material planning for **POWERGRID Corporation of India Limited** transmission infrastructure projects.
 
+
+
+
 ---
 
 ## 📋 Table of Contents
